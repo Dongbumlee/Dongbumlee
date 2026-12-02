@@ -6,7 +6,6 @@ Agentic Systems · Governed Agent Infrastructure · Developer Tooling</p>
 <p align="center">
 <a href="https://github.com/Dongbumlee/ontosmith">OntoSmith</a> ·
 <a href="https://github.com/Dongbumlee/sdlc-harness">sdlc-harness</a> ·
-<a href="https://github.com/Dongbumlee/agentops">AgentOps</a> ·
 <a href="https://www.linkedin.com/in/dongbum/">LinkedIn</a>
 </p>
 
